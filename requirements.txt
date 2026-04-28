@@ -1,0 +1,19 @@
+# Core
+requests>=2.31
+pandas>=2.0
+openai>=1.0
+praw>=7.7
+
+# YouTube
+google-api-python-client>=2.100
+
+# TikTok deep scraping (optional — needs Playwright)
+TikTokApi>=6.3
+playwright>=1.42
+
+# Dashboard
+streamlit>=1.32
+plotly>=5.18
+
+# Utils
+python-dotenv>=1.0
